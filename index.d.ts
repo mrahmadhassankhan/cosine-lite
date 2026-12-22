@@ -1,0 +1,10 @@
+type Vec = ArrayLike<number>;
+export function dot(a: Vec, b: Vec): number;
+export function norm(a: Vec): number;
+export function cosine(a: Vec, b: Vec): number;
+export function normalize(a: Vec): number[];
+export function distance(a: Vec, b: Vec): number;
+export function euclidean(a: Vec, b: Vec): number;
+export function mean(vectors: Vec[]): number[];
+export function topK<T>(query: Vec, items: T[], k?: number, opts?: { get?: (item: T) => Vec; minScore?: number }): { item: T; index: number; score: number }[];
+export default cosine;
